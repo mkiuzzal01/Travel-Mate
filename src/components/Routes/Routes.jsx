@@ -138,9 +138,147 @@ const router = createBrowserRouter([
             return info;
           });
         },
+        element: (
+          <PrivateRoute>
+            <Suspense fallback={<Loading></Loading>}>
+              <View_Country></View_Country>
+            </Suspense>
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/Thailand",
+        loader: () => fetch("/Thailand.json"),
+        element: (
+          <Suspense fallback={<Loading></Loading>}>
+            <Thailand></Thailand>
+          </Suspense>
+        ),
+      },
+      {
+        path: "/Thailand/:id",
+        loader: async (params) => {
+          return axios.get("/Thailand.json").then((data) => {
+            const country = data.data;
+            const info = country.find((count) => count.id == params.params.id);
+            return info;
+          });
+        },
+        element: (
+          <PrivateRoute>
+            <Suspense fallback={<Loading></Loading>}>
+              <View_Country></View_Country>
+            </Suspense>
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/Indonesia",
+        loader: () => fetch("/Indonesia.json"),
+        element: (
+          <Suspense fallback={<Loading></Loading>}>
+            <Indonesia></Indonesia>
+          </Suspense>
+        ),
+      },
+      {
+        path: "/Indonesia/:id",
+        loader: async (params) => {
+          return axios.get("/Indonesia.json").then((data) => {
+            const country = data.data;
+            const info = country.find((count) => count.id == params.params.id);
+            return info;
+          });
+        },
+        element: (
+          <PrivateRoute>
+            <Suspense fallback={<Loading></Loading>}>
+              <View_Country></View_Country>
+            </Suspense>
+          </PrivateRoute>
+        ),
+      },
 
-    ]
-  }
+      {
+        path: "/Malaysia",
+        loader: () => fetch("/Malaysia.json"),
+        element: (
+          <Suspense fallback={<Loading></Loading>}>
+            <Malaysia></Malaysia>
+          </Suspense>
+        ),
+      },
+      {
+        path: "/Malaysia/:id",
+        loader: async (params) => {
+          return axios.get("/Malaysia.json").then((data) => {
+            const country = data.data;
+            const info = country.find((count) => count.id == params.params.id);
+            return info;
+          });
+        },
+        element: (
+          <PrivateRoute>
+            <Suspense fallback={<Loading></Loading>}>
+              <View_Country></View_Country>
+            </Suspense>
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/Vietnam",
+        loader: () => fetch("/Vietnam.json"),
+        element: (
+          <Suspense fallback={<Loading></Loading>}>
+            <Vietnam></Vietnam>
+          </Suspense>
+        ),
+      },
+      {
+        path: "/Vietnam/:id",
+        loader: async (params) => {
+          return axios.get("/Vietnam.json").then((data) => {
+            const country = data.data;
+            const info = country.find((count) => count.id == params.params.id);
+            return info;
+          });
+        },
+        element: (
+          <PrivateRoute>
+            <Suspense fallback={<Loading></Loading>}>
+              <View_Country></View_Country>
+            </Suspense>
+          </PrivateRoute>
+        ),
+      },
+      {
+        path: "/Cambodia",
+        loader: () => fetch("/Cambodia.json"),
+        element: (
+          <Suspense fallback={<Loading></Loading>}>
+            <Cambodia></Cambodia>
+          </Suspense>
+        ),
+      },
+      {
+        path: "/Cambodia/:id",
+        loader: async (params) => {
+          return axios.get("/Cambodia.json").then((data) => {
+            const country = data.data;
+            const info = country.find((count) => count.id == params.params.id);
+            return info;
+          });
+        },
+        element: (
+          <PrivateRoute>
+            <Suspense fallback={<Loading></Loading>}>
+              <View_Country></View_Country>
+            </Suspense>
+          </PrivateRoute>
+        ),
+      },
+    ],
+  },
 ]);
 
 export default router;
