@@ -18,3 +18,22 @@ Leading Edge: Positioned as a pioneering platform among tourism websites.
 2. Editable Content: Users can update or delete their shared places as desired.
    
 3. Contact Us: Users can submit queries and provide instructions via the Contact Us page.
+
+## Uses Technology:
+=> Front-end: HTML, CSS, Tailwind, JavaScript, React js
+
+=> Backend: Node js, Express js
+
+=> Database: MongoDB
+
+=>Authentication: Firebase
+
+## Follow the instructions if running this project on a local machine:
+=> npm install
+
+=> Set up Environment Variables
+
+=> npm run dev
+
+
+
